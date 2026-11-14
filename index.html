@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>おでかけナビ 〜今日は、子どもとどこ行く？〜</title>
-<meta name="description" content="関東1都6県と山梨・静岡・福島・長野の、子どもと楽しめるお出かけスポットを、年齢・天気・料金・距離・行き方から探せるサイトです。">
+<meta name="description" content="関東を中心に、子連れで楽しめるお出かけスポットを、年齢・天気・料金・距離・行き方から探せるサイトです。">
 <link rel="canonical" href="https://odekakenavi.github.io/">
+<meta http-equiv="refresh" content="3;url=https://odekakenavi.github.io/odekake-navi/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/icon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -25,6 +26,7 @@ main{max-width:420px}
 img{width:128px;height:128px;border-radius:28px}
 h1{font-size:22px;margin:16px 0 8px}
 p{color:var(--soft);line-height:1.8;font-size:14px;margin:0 0 20px}
+.note{font-size:12px;margin:16px 0 0}
 a.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none}
 </style>
 </head>
@@ -32,8 +34,20 @@ a.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:var(
 <main>
 <img src="/icon-192.png" alt="おでかけナビのアイコン" width="128" height="128">
 <h1>おでかけナビ</h1>
-<p>〜今日は、子どもとどこ行く？〜<br>関東1都6県と山梨・静岡・福島・長野の、子どもと楽しめるお出かけスポットを、年齢・天気・料金・距離・行き方から探せます。</p>
-<a class="btn" href="/odekake-navi/">おでかけナビを開く</a>
+<p>〜今日は、子どもとどこ行く？〜<br>関東を中心に、子連れで楽しめるお出かけスポットを、年齢・天気・料金・距離・行き方から探せます。</p>
+<a class="btn" href="https://odekakenavi.github.io/odekake-navi/">おでかけナビを開く</a>
+<p class="note" id="note">3秒後に自動で移動します…</p>
+<noscript><p class="note">自動で移動しない場合は、上のボタンを押してください。</p></noscript>
 </main>
+<script>
+(function(){
+  var url="https://odekakenavi.github.io/odekake-navi/",n=3,el=document.getElementById("note");
+  var t=setInterval(function(){
+    n--;
+    if(n>0){el.textContent=n+"秒後に自動で移動します…";}
+    else{clearInterval(t);el.textContent="移動中…";location.replace(url);}
+  },1000);
+})();
+</script>
 </body>
 </html>
