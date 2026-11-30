@@ -75,4 +75,5 @@ Allow: /
 Disallow: /creator.odekake-navi/
 Disallow: /odekakenavi-test/
 
+Sitemap: https://odekakenavi.github.io/sitemap.xml
 Sitemap: https://odekakenavi.github.io/odekake-navi/sitemap.xml
